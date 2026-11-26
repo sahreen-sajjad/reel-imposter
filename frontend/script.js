@@ -1,4 +1,4 @@
-const API='http://localhost:8000';
+const API='https://reel-imposter.onrender.com';
 const $=id=>document.getElementById(id), colors={A:'red',B:'blue',C:'green',D:'yellow'};
 let gameId=null,selected=null,round=0,total=0;
 function status(text,loading=false){$('status').textContent=text;$('status').classList.toggle('loading',loading)}
